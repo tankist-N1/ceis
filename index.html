@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinMVP</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Вот эта обертка создаст эффект телефона -->
+    <div class="phone-frame">
+        <div class="app-container">
+            <div class="status-bar">
+                <span>9:41</span>
+                <div class="status-icons">
+                    <span>📶</span>
+                    <span>🔋</span>
+                    <span class="battery-level">94%</span>
+                </div>
+            </div>
+            
+            <div class="content" id="content"></div>
+            
+            <div class="bottom-nav">
+                <!-- Главная -->
+                <div class="nav-item active" data-page="main">
+                    <span class="nav-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 19H9V13H15V19H18V10L12 5L6 10V19Z" fill="currentColor"/>
+                        </svg>
+                    </span>
+                    <span>Главная</span>
+                </div>
+                
+                <!-- Портфель (НОВАЯ ВКЛАДКА) -->
+                <div class="nav-item" data-page="portfolio">
+                    <span class="nav-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 6H16V4C16 2.89 15.11 2 14 2H10C8.89 2 8 2.89 8 4V6H4C2.89 6 2.01 6.89 2.01 8L2 19C2 20.11 2.89 21 4 21H20C21.11 21 22 20.11 22 19V8C22 6.89 21.11 6 20 6ZM14 6H10V4H14V6Z" fill="currentColor"/>
+                        </svg>
+                    </span>
+                    <span>Портфель</span>
+                </div>
+                
+                <!-- Рынок -->
+                <div class="nav-item" data-page="market">
+                    <span class="nav-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 18C5.9 18 5.01 18.9 5.01 20C5.01 21.1 5.9 22 7 22C8.1 22 9 21.1 9 20C9 18.9 8.1 18 7 18ZM17 18C15.9 18 15.01 18.9 15.01 20C15.01 21.1 15.9 22 17 22C18.1 22 19 21.1 19 20C19 18.9 18.1 18 17 18ZM7.17 14.75L7.2 14.63L8.1 13H15.55C16.3 13 16.96 12.59 17.3 11.97L20.88 5.48L19.42 4.49L16.21 10H8.53L8.4 9.73L6.16 5H3V7H5L7.5 12.59L6.25 14.98C6.09 15.31 6 15.68 6 16.07C6 17.1 6.9 18 7.93 18H19V16H7.93C7.69 16 7.5 15.81 7.5 15.57C7.5 15.5 7.52 15.44 7.55 15.38L7.17 14.75Z" fill="currentColor"/>
+                        </svg>
+                    </span>
+                    <span>Рынок</span>
+                </div>
+                
+                <!-- Новости -->
+                <div class="nav-item" data-page="news">
+                    <span class="nav-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 6H20M4 12H20M4 18H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <span>Новости</span>
+                </div>
+                
+                <!-- Помощь -->
+                <div class="nav-item" data-page="help">
+                    <span class="nav-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M12 8V12M12 16H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <span>Помощь</span>
+                </div>
+                
+                <!-- Профиль -->
+                <div class="nav-item" data-page="profile">
+                    <span class="nav-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                            <path d="M20 21V19C20 16.8 18.2 15 16 15H8C5.8 15 4 16.8 4 19V21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                        </svg>
+                    </span>
+                    <span>Профиль</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

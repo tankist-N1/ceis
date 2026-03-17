@@ -1,0 +1,33 @@
+{
+  "name": "finance-mvp",
+  "version": "1.0.0",
+  "description": "MVP финансового приложения с полной структурой",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server --port=3000 --watch=.",
+    "build": "echo 'No build step required'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "finance",
+    "mvp",
+    "pwa",
+    "investments",
+    "mobile-app"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/finance-mvp"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/finance-mvp/issues"
+  },
+  "homepage": "https://github.com/yourusername/finance-mvp#readme"
+}
